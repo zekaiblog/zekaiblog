@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Zekai Zhang 👋
 
-<!--
-**zekaiblog/zekaiblog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ph.D. student at **Peking University**.
 
-Here are some ideas to get you started:
+## Qwen-Image Series
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a core contributor to the **Qwen-Image** series, including the following releases:
+
+- Qwen-Image
+- Qwen-Image-Edit
+- Qwen-Image-Edit-2511
+- Qwen-Image-2512
+- Qwen-Image-2.0
+- Qwen-Image-2.1
+- Qwen-Image-3.0
+
+## First-Author Papers
+
+- [Qwen-Image-VAE-2.0](https://arxiv.org/pdf/2605.13565)
+- [Qwen-Image-Agent](https://arxiv.org/pdf/2606.26907)
+- [Qwen-Image-PE](https://arxiv.org/pdf/2610.33472)
+- [Qwen-SVG](https://arxiv.org/pdf/2612.15631)
+
+Mail: [justinzzk2002@163.com](mailto:justinzzk2002@163.com)
